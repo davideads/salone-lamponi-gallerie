@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-11-28T06:21:19.072Z",
-  "totale": 42,
+  "aggiornato": "2026-11-29T06:17:17.497Z",
+  "totale": 41,
   "mostre": [
     {
       "galleria": "Galleria Gracis",
@@ -23,16 +23,6 @@
       "sito": "https://www.glendacinquegrana.com"
     },
     {
-      "galleria": "Colombo's Gallery",
-      "id": "colombo",
-      "titolo": "RIP IT UP AND START AGAIN Alessandro Bazan, Marco Cingolani, Aldo Damioli, Daniele Galliano, Max Rohr",
-      "link": "https://colomboarte.com/rip-it-up-and-start-again/",
-      "dal": "2026-11-26",
-      "al": "2027-01-26",
-      "logo": "https://www.salonelamponi.it/assets/img/loghi%20gallerie/GALLERY_COLOMBO.png",
-      "sito": "https://colomboarte.com"
-    },
-    {
       "galleria": "Lia Rumma",
       "id": "liarumma",
       "titolo": "Looking into the Past",
@@ -51,6 +41,16 @@
       "al": "2027-01-27",
       "logo": "https://www.canepaneri.com/pagine/sfondi/LogoTop.png",
       "sito": "https://www.canepaneri.com"
+    },
+    {
+      "galleria": "Colombo's Gallery",
+      "id": "colombo",
+      "titolo": "RIP IT UP AND START AGAIN Alessandro Bazan, Marco Cingolani, Aldo Damioli, Daniele Galliano, Max Rohr",
+      "link": "https://colomboarte.com/rip-it-up-and-start-again/",
+      "dal": "2026-11-26",
+      "al": "2027-01-26",
+      "logo": "https://www.salonelamponi.it/assets/img/loghi%20gallerie/GALLERY_COLOMBO.png",
+      "sito": "https://colomboarte.com"
     },
     {
       "galleria": "Massimo De Carlo",
@@ -386,16 +386,6 @@
       "sito": "https://giomarconi.com"
     },
     {
-      "galleria": "ArtNoble Gallery",
-      "id": "artnoble",
-      "titolo": "Una Isla Coronada en el Océano",
-      "link": "https://artnoble.it/exhibitions/una-isla-coronada-en-el-oceano/",
-      "dal": "2026-11-21",
-      "al": "2026-11-28",
-      "logo": "https://artnoble.it/wp-content/uploads/2021/10/artnoble-text-02.svg",
-      "sito": "https://artnoble.it"
-    },
-    {
       "galleria": "Pirelli HangarBicocca",
       "id": "hangarbicocca",
       "titolo": "Luciano Fabro: Abitare lo spazio",
@@ -469,11 +459,11 @@
     {
       "galleria": "ArtNoble Gallery",
       "esito": "errore",
-      "mostre": 2,
+      "mostre": 1,
       "logo": "https://artnoble.it/wp-content/uploads/2021/10/artnoble-text-02.svg",
       "note": [
         "pagina di verifica anti-robot",
-        "tenute 2 mostre dall'aggiornamento precedente"
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {

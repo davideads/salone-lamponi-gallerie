@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-03T07:43:52.006Z",
-  "totale": 40,
+  "aggiornato": "2026-12-04T06:25:06.891Z",
+  "totale": 42,
   "mostre": [
     {
       "galleria": "Galleria Gracis",
@@ -11,6 +11,16 @@
       "al": "2026-12-23",
       "logo": "https://www.galleriagracis.com/wp-content/uploads/2019/04/gracis_logo.png",
       "sito": "https://www.galleriagracis.com"
+    },
+    {
+      "galleria": "A arte Invernizzi",
+      "id": "aarteinvernizzi",
+      "titolo": "Alan Charlton",
+      "link": "https://www.aarteinvernizzi.it/it/esposizioni/alan-charlton-02-12-2026-16-02-2027/vedute",
+      "dal": "2026-12-02",
+      "al": "2027-02-16",
+      "logo": "https://www.aarteinvernizzi.it/public/aarte/assets/images/logo.png",
+      "sito": "https://www.aarteinvernizzi.it"
     },
     {
       "galleria": "Galleria della Chiusa",
@@ -405,6 +415,16 @@
       "al": "2027-02-21",
       "logo": "https://www.salonelamponi.it/assets/img/loghi%20gallerie/Pirelli-HangarBicocca.jpg",
       "sito": "https://pirellihangarbicocca.org"
+    },
+    {
+      "galleria": "BUILDING",
+      "id": "building",
+      "titolo": "Per filo e per segno — 12/12. Niki Berlinguer",
+      "link": "https://building-gallery.com/exhibitions/per-filo-e-per-segno-12-12-niki-berlinguer/",
+      "dal": "2026-12-03",
+      "al": "2027-01-07",
+      "logo": "https://building-gallery.com/wp-content/themes/building/img/building-logo.png",
+      "sito": "https://building-gallery.com"
     }
   ],
   "rapporto": [
@@ -420,13 +440,12 @@
     },
     {
       "galleria": "A arte Invernizzi",
-      "esito": "errore",
-      "mostre": 0,
+      "esito": "ok",
+      "mostre": 1,
       "logo": "https://www.aarteinvernizzi.it/public/aarte/assets/images/logo.png",
       "note": [
-        "link trovati: 0",
-        "schede lette: 0, mostre in corso: 0",
-        "nessun link trovato nella pagina elenco"
+        "link trovati: 1",
+        "schede lette: 1, mostre in corso: 1"
       ]
     },
     {
@@ -472,11 +491,11 @@
     {
       "galleria": "BUILDING",
       "esito": "ok",
-      "mostre": 2,
+      "mostre": 3,
       "logo": "https://building-gallery.com/wp-content/themes/building/img/building-logo.png",
       "note": [
-        "link trovati: 2",
-        "schede lette: 2, mostre in corso: 2"
+        "link trovati: 3",
+        "schede lette: 3, mostre in corso: 3"
       ]
     },
     {
@@ -693,12 +712,11 @@
     },
     {
       "galleria": "Galleria Fumagalli",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://galleriafumagalli.com/wp-content/uploads/2019/01/logo-galleria-fumagalli.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 98",
-        "schede lette: 1, mostre in corso: 0"
+        "HTTP 503"
       ]
     },
     {
@@ -727,14 +745,16 @@
       "mostre": 0,
       "logo": "non trovato",
       "note": [
-        "fetch failed"
+        "link trovati: 0",
+        "schede lette: 0, mostre in corso: 0",
+        "nessun link trovato nella pagina elenco"
       ]
     },
     {
       "galleria": "Galleria Patricia Armocida",
       "esito": "errore",
       "mostre": 0,
-      "logo": "https://4sigma-storage.fra1.cdn.digitaloceanspaces.com/galleriapatriciaarmocida-1669/static/sito/img/patricia-armocida_logo.png?v=57",
+      "logo": "https://4sigma-storage.fra1.cdn.digitaloceanspaces.com/galleriapatriciaarmocida-1669/static/sito/img/patricia-armocida_logo.png?v=59",
       "note": [
         "link trovati: 0",
         "schede lette: 0, mostre in corso: 0",
@@ -823,12 +843,11 @@
     },
     {
       "galleria": "Loom Gallery",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://loomgallery.com/wp-content/uploads/2025/05/loom-logo2025.svg",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 32",
-        "schede lette: 0, mostre in corso: 0"
+        "This operation was aborted"
       ]
     },
     {
@@ -964,12 +983,11 @@
     },
     {
       "galleria": "Ribot",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://www.ribotgallery.com/wp-content/uploads/2022/03/cropped-cropped-Ribot_logo-pos-neg-2-2-1.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 49",
-        "schede lette: 2, mostre in corso: 0"
+        "fetch failed"
       ]
     },
     {

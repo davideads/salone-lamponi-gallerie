@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-04T06:25:06.891Z",
-  "totale": 42,
+  "aggiornato": "2026-12-05T06:19:32.919Z",
+  "totale": 41,
   "mostre": [
     {
       "galleria": "Galleria Gracis",
@@ -389,10 +389,10 @@
     {
       "galleria": "BUILDING",
       "id": "building",
-      "titolo": "M.O.O.R. — Gianluca Balocco. Abandon Sight",
-      "link": "https://building-gallery.com/exhibitions/m-o-o-r-gianluca-balocco-abandon-sight/",
-      "dal": "2026-11-05",
-      "al": "2026-12-05",
+      "titolo": "Per filo e per segno — 12/12. Niki Berlinguer",
+      "link": "https://building-gallery.com/exhibitions/per-filo-e-per-segno-12-12-niki-berlinguer/",
+      "dal": "2026-12-03",
+      "al": "2027-01-07",
       "logo": "https://building-gallery.com/wp-content/themes/building/img/building-logo.png",
       "sito": "https://building-gallery.com"
     },
@@ -415,16 +415,6 @@
       "al": "2027-02-21",
       "logo": "https://www.salonelamponi.it/assets/img/loghi%20gallerie/Pirelli-HangarBicocca.jpg",
       "sito": "https://pirellihangarbicocca.org"
-    },
-    {
-      "galleria": "BUILDING",
-      "id": "building",
-      "titolo": "Per filo e per segno — 12/12. Niki Berlinguer",
-      "link": "https://building-gallery.com/exhibitions/per-filo-e-per-segno-12-12-niki-berlinguer/",
-      "dal": "2026-12-03",
-      "al": "2027-01-07",
-      "logo": "https://building-gallery.com/wp-content/themes/building/img/building-logo.png",
-      "sito": "https://building-gallery.com"
     }
   ],
   "rapporto": [
@@ -491,11 +481,11 @@
     {
       "galleria": "BUILDING",
       "esito": "ok",
-      "mostre": 3,
+      "mostre": 2,
       "logo": "https://building-gallery.com/wp-content/themes/building/img/building-logo.png",
       "note": [
-        "link trovati: 3",
-        "schede lette: 3, mostre in corso: 3"
+        "link trovati: 2",
+        "schede lette: 2, mostre in corso: 2"
       ]
     },
     {
@@ -712,11 +702,12 @@
     },
     {
       "galleria": "Galleria Fumagalli",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://galleriafumagalli.com/wp-content/uploads/2019/01/logo-galleria-fumagalli.png",
       "note": [
-        "HTTP 503"
+        "link trovati: 98",
+        "schede lette: 1, mostre in corso: 0"
       ]
     },
     {
@@ -745,9 +736,7 @@
       "mostre": 0,
       "logo": "non trovato",
       "note": [
-        "link trovati: 0",
-        "schede lette: 0, mostre in corso: 0",
-        "nessun link trovato nella pagina elenco"
+        "fetch failed"
       ]
     },
     {
@@ -814,12 +803,12 @@
     },
     {
       "galleria": "ICA Milano",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 2,
-      "logo": "https://www.salonelamponi.it/assets/img/loghi gallerie/ica.png",
+      "logo": "https://www.salonelamponi.it/assets/img/loghi%20gallerie/ica.png",
       "note": [
-        "This operation was aborted",
-        "tenute 2 mostre dall'aggiornamento precedente"
+        "link trovati: 41",
+        "schede lette: 2, mostre in corso: 2"
       ]
     },
     {
@@ -843,11 +832,12 @@
     },
     {
       "galleria": "Loom Gallery",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://loomgallery.com/wp-content/uploads/2025/05/loom-logo2025.svg",
       "note": [
-        "This operation was aborted"
+        "link trovati: 32",
+        "schede lette: 0, mostre in corso: 0"
       ]
     },
     {
@@ -983,11 +973,12 @@
     },
     {
       "galleria": "Ribot",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://www.ribotgallery.com/wp-content/uploads/2022/03/cropped-cropped-Ribot_logo-pos-neg-2-2-1.png",
       "note": [
-        "fetch failed"
+        "link trovati: 49",
+        "schede lette: 2, mostre in corso: 0"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T06:19:32.919Z",
+  "aggiornato": "2026-12-06T06:17:28.139Z",
   "totale": 41,
   "mostre": [
     {
@@ -525,7 +525,7 @@
       "mostre": 0,
       "logo": "https://www.casadegliartisti.org/wp-content/uploads/2020/06/CasaDegliArtisti-logo-h-dark-p-300.png",
       "note": [
-        "link trovati: 42",
+        "link trovati: 43",
         "schede lette: 1, mostre in corso: 0"
       ]
     },
@@ -942,12 +942,12 @@
     },
     {
       "galleria": "Pirelli HangarBicocca",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 2,
-      "logo": "https://www.salonelamponi.it/assets/img/loghi%20gallerie/Pirelli-HangarBicocca.jpg",
+      "logo": "https://www.salonelamponi.it/assets/img/loghi gallerie/Pirelli-HangarBicocca.jpg",
       "note": [
-        "link trovati: 6",
-        "schede lette: 2, mostre in corso: 2"
+        "HTTP 503",
+        "tenute 2 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -973,12 +973,11 @@
     },
     {
       "galleria": "Ribot",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://www.ribotgallery.com/wp-content/uploads/2022/03/cropped-cropped-Ribot_logo-pos-neg-2-2-1.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 49",
-        "schede lette: 2, mostre in corso: 0"
+        "fetch failed"
       ]
     },
     {

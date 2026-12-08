@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-07T06:42:14.938Z",
+  "aggiornato": "2026-12-08T16:55:14.697Z",
   "totale": 41,
   "mostre": [
     {
@@ -672,12 +672,11 @@
     },
     {
       "galleria": "Fondazione Sozzani",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://fondazionesozzani.org/wp-content/uploads/2020/12/logo-Fondazione-sozzani-1.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 1",
-        "schede lette: 1, mostre in corso: 0"
+        "This operation was aborted"
       ]
     },
     {
@@ -942,12 +941,12 @@
     },
     {
       "galleria": "Pirelli HangarBicocca",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 2,
-      "logo": "https://www.salonelamponi.it/assets/img/loghi gallerie/Pirelli-HangarBicocca.jpg",
+      "logo": "https://www.salonelamponi.it/assets/img/loghi%20gallerie/Pirelli-HangarBicocca.jpg",
       "note": [
-        "HTTP 503",
-        "tenute 2 mostre dall'aggiornamento precedente"
+        "link trovati: 6",
+        "schede lette: 2, mostre in corso: 2"
       ]
     },
     {
@@ -973,11 +972,12 @@
     },
     {
       "galleria": "Ribot",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://www.ribotgallery.com/wp-content/uploads/2022/03/cropped-cropped-Ribot_logo-pos-neg-2-2-1.png",
       "note": [
-        "fetch failed"
+        "link trovati: 49",
+        "schede lette: 2, mostre in corso: 0"
       ]
     },
     {

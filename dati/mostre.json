@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-08T16:55:14.697Z",
+  "aggiornato": "2026-12-09T19:08:40.372Z",
   "totale": 41,
   "mostre": [
     {
@@ -96,7 +96,7 @@
     {
       "galleria": "Thaddaeus Ropac",
       "id": "ropac",
-      "titolo": "Martha Jungwirth — Minna's Bedroom",
+      "titolo": "Martha Jungwirth — Minna’s Bedroom",
       "link": "https://ropac.net/exhibitions/817-martha-jungwirth-minna-s-bedroom/",
       "dal": "2026-11-24",
       "al": "2027-01-22",
@@ -322,7 +322,7 @@
       "titolo": "UWE WITTWER Controcorrente",
       "link": "https://monicadecardenas.com/uwe-wittwer-controcorrente/",
       "dal": "2026-09-24",
-      "al": "2027-01-09",
+      "al": "2027-01-14",
       "logo": "https://monicadecardenas.com/wp-content/uploads/2019/11/logo-01.svg",
       "sito": "https://monicadecardenas.com"
     },
@@ -672,11 +672,12 @@
     },
     {
       "galleria": "Fondazione Sozzani",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://fondazionesozzani.org/wp-content/uploads/2020/12/logo-Fondazione-sozzani-1.png",
       "note": [
-        "This operation was aborted"
+        "link trovati: 1",
+        "schede lette: 1, mostre in corso: 0"
       ]
     },
     {
@@ -851,12 +852,12 @@
     },
     {
       "galleria": "M77 Gallery",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://www.m77gallery.com/wp-content/uploads/2021/07/LOGO_M77_new.png",
       "note": [
-        "link trovati: 34",
-        "schede lette: 10, mostre in corso: 1"
+        "HTTP 500",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -925,7 +926,7 @@
       "mostre": 1,
       "logo": "https://monicadecardenas.com/wp-content/uploads/2019/11/logo-01.svg",
       "note": [
-        "link trovati: 13",
+        "link trovati: 12",
         "schede lette: 1, mostre in corso: 1"
       ]
     },
@@ -972,12 +973,11 @@
     },
     {
       "galleria": "Ribot",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://www.ribotgallery.com/wp-content/uploads/2022/03/cropped-cropped-Ribot_logo-pos-neg-2-2-1.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 49",
-        "schede lette: 2, mostre in corso: 0"
+        "fetch failed"
       ]
     },
     {

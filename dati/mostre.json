@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-09T19:08:40.372Z",
+  "aggiornato": "2026-12-10T21:02:04.780Z",
   "totale": 41,
   "mostre": [
     {
@@ -490,13 +490,12 @@
     },
     {
       "galleria": "C+N Gallery Canepaneri",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://www.canepaneri.com/pagine/sfondi/LogoTop.png",
       "note": [
-        "link trovati: 2",
-        "scartata (non a Milano): https://www.canepaneri.com/easyEvents/EventiLeggi.asp?pid=1&EventiID=319",
-        "schede lette: 2, mostre in corso: 1"
+        "fetch failed",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -672,12 +671,11 @@
     },
     {
       "galleria": "Fondazione Sozzani",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://fondazionesozzani.org/wp-content/uploads/2020/12/logo-Fondazione-sozzani-1.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 1",
-        "schede lette: 1, mostre in corso: 0"
+        "fetch failed"
       ]
     },
     {
@@ -743,7 +741,7 @@
       "galleria": "Galleria Patricia Armocida",
       "esito": "errore",
       "mostre": 0,
-      "logo": "https://4sigma-storage.fra1.cdn.digitaloceanspaces.com/galleriapatriciaarmocida-1669/static/sito/img/patricia-armocida_logo.png?v=59",
+      "logo": "https://4sigma-storage.fra1.cdn.digitaloceanspaces.com/galleriapatriciaarmocida-1669/static/sito/img/patricia-armocida_logo.png?v=61",
       "note": [
         "link trovati: 0",
         "schede lette: 0, mostre in corso: 0",
@@ -852,12 +850,12 @@
     },
     {
       "galleria": "M77 Gallery",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://www.m77gallery.com/wp-content/uploads/2021/07/LOGO_M77_new.png",
       "note": [
-        "HTTP 500",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 34",
+        "schede lette: 10, mostre in corso: 1"
       ]
     },
     {

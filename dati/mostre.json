@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-13T20:05:33.976Z",
+  "aggiornato": "2026-12-14T22:58:21.500Z",
   "totale": 39,
   "mostre": [
     {
@@ -273,7 +273,6 @@
       "dal": "2026-10-01",
       "al": null,
       "logo": "https://galleriazero.it/wp-content/uploads/2020/12/cropped-zerofavicon_Tavola-disegno-1-192x192.png",
-      "logoIcona": true,
       "sito": "https://galleriazero.it"
     },
     {
@@ -410,22 +409,22 @@
     },
     {
       "galleria": "A arte Invernizzi",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://www.aarteinvernizzi.it/public/aarte/assets/images/logo.png",
       "note": [
-        "link trovati: 1",
-        "schede lette: 1, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
       "galleria": "Anni Wu",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://anniwu.com/wp-content/uploads/2025/04/nero.svg",
       "note": [
-        "link trovati: 11",
-        "schede lette: 1, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -440,12 +439,12 @@
     },
     {
       "galleria": "ArtNoble Gallery",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://artnoble.it/wp-content/uploads/2021/10/artnoble-text-02.svg",
       "note": [
-        "link trovati: 27",
-        "schede lette: 1, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -500,11 +499,12 @@
     },
     {
       "galleria": "Casa degli Artisti",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://www.casadegliartisti.org/wp-content/uploads/2020/06/CasaDegliArtisti-logo-h-dark-p-300.png",
       "note": [
-        "fetch failed"
+        "link trovati: 43",
+        "schede lette: 1, mostre in corso: 0"
       ]
     },
     {
@@ -531,9 +531,11 @@
       "galleria": "Ciaccia Levi",
       "esito": "errore",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://www.ciaccialevi.com/assets/favicon/apple-touch-icon.png (icona del sito)",
       "note": [
-        "fetch failed"
+        "link trovati: 0",
+        "schede lette: 0, mostre in corso: 0",
+        "nessun link trovato nella pagina elenco"
       ]
     },
     {
@@ -553,7 +555,6 @@
       "logo": "https://www.salonelamponi.it/assets/img/loghi%20gallerie/GALLERY_COLOMBO.png",
       "note": [
         "link trovati: 175",
-        "scheda non letta https://colomboarte.com/max-rohr-somewhere-sometime/: fetch failed",
         "schede lette: 6, mostre in corso: 1"
       ]
     },
@@ -630,12 +631,11 @@
     },
     {
       "galleria": "Fondazione Nicola Trussardi",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://www.fondazionenicolatrussardi.com/wp-content/themes/adios-child/img/logo_fondazione.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 35",
-        "schede lette: 4, mostre in corso: 0"
+        "pagina di verifica anti-robot"
       ]
     },
     {
@@ -649,11 +649,12 @@
     },
     {
       "galleria": "Fondazione Sozzani",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://fondazionesozzani.org/wp-content/uploads/2020/12/logo-Fondazione-sozzani-1.png",
       "note": [
-        "fetch failed"
+        "link trovati: 1",
+        "schede lette: 1, mostre in corso: 0"
       ]
     },
     {
@@ -688,21 +689,22 @@
     },
     {
       "galleria": "Galleria Giovanni Bonelli",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://www.galleriagiovannibonelli.com/wp-content/uploads/2020/04/logo-b.png",
       "note": [
-        "fetch failed"
+        "link trovati: 76",
+        "schede lette: 10, mostre in corso: 0"
       ]
     },
     {
       "galleria": "Galleria Gracis",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://www.galleriagracis.com/wp-content/uploads/2019/04/gracis_logo.png",
       "note": [
-        "fetch failed",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 29",
+        "schede lette: 4, mostre in corso: 1"
       ]
     },
     {
@@ -809,12 +811,11 @@
     },
     {
       "galleria": "Loom Gallery",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://loomgallery.com/wp-content/uploads/2025/05/loom-logo2025.svg",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 32",
-        "schede lette: 0, mostre in corso: 0"
+        "pagina di verifica anti-robot"
       ]
     },
     {
@@ -829,12 +830,12 @@
     },
     {
       "galleria": "M77 Gallery",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://www.m77gallery.com/wp-content/uploads/2021/07/LOGO_M77_new.png",
       "note": [
-        "link trovati: 34",
-        "schede lette: 10, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -859,12 +860,12 @@
     },
     {
       "galleria": "Marcorossi artecontemporanea",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://www.marcorossiartecontemporanea.com/wp-content/uploads/2021/03/Raggruppa-501-e1615807468179.png",
       "note": [
-        "link trovati: 28",
-        "schede lette: 1, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -899,12 +900,12 @@
     },
     {
       "galleria": "Monica De Cardenas",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://monicadecardenas.com/wp-content/uploads/2019/11/logo-01.svg",
       "note": [
-        "link trovati: 12",
-        "schede lette: 1, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -980,12 +981,11 @@
     },
     {
       "galleria": "Tommaso Calabro",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "SVG dalla pagina",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 25",
-        "schede lette: 0, mostre in corso: 0"
+        "pagina di verifica anti-robot"
       ]
     },
     {
@@ -1000,12 +1000,12 @@
     },
     {
       "galleria": "ZERO…",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
-      "logo": "https://galleriazero.it/wp-content/uploads/2020/12/cropped-zerofavicon_Tavola-disegno-1-192x192.png (icona del sito)",
+      "logo": "https://galleriazero.it/wp-content/uploads/2020/12/cropped-zerofavicon_Tavola-disegno-1-192x192.png",
       "note": [
-        "link trovati: 52",
-        "schede lette: 1, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     }
   ]

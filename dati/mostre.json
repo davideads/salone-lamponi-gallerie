@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-14T22:58:21.500Z",
-  "totale": 39,
+  "aggiornato": "2026-12-16T01:24:00.538Z",
+  "totale": 37,
   "mostre": [
     {
       "galleria": "Galleria Gracis",
@@ -266,26 +266,6 @@
       "sito": "https://giomarconi.com"
     },
     {
-      "galleria": "ZERO…",
-      "id": "zero",
-      "titolo": "Gravità e Grazia — part two",
-      "link": "https://galleriazero.it/works/gravita-e-grazia-part-two/",
-      "dal": "2026-10-01",
-      "al": null,
-      "logo": "https://galleriazero.it/wp-content/uploads/2020/12/cropped-zerofavicon_Tavola-disegno-1-192x192.png",
-      "sito": "https://galleriazero.it"
-    },
-    {
-      "galleria": "ArtNoble Gallery",
-      "id": "artnoble",
-      "titolo": "All together: \"Goodbye Master!\"",
-      "link": "https://artnoble.it/exhibitions/all-together-goodbye-master/",
-      "dal": "2026-09-30",
-      "al": "2026-12-15",
-      "logo": "https://artnoble.it/wp-content/uploads/2021/10/artnoble-text-02.svg",
-      "sito": "https://artnoble.it"
-    },
-    {
       "galleria": "Galleria Raffaella Cortese",
       "id": "raffaellacortese",
       "titolo": "Metamorfosi",
@@ -409,22 +389,22 @@
     },
     {
       "galleria": "A arte Invernizzi",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://www.aarteinvernizzi.it/public/aarte/assets/images/logo.png",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 1",
+        "schede lette: 1, mostre in corso: 1"
       ]
     },
     {
       "galleria": "Anni Wu",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://anniwu.com/wp-content/uploads/2025/04/nero.svg",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 11",
+        "schede lette: 1, mostre in corso: 1"
       ]
     },
     {
@@ -439,31 +419,32 @@
     },
     {
       "galleria": "ArtNoble Gallery",
-      "esito": "errore",
-      "mostre": 1,
+      "esito": "ok",
+      "mostre": 0,
       "logo": "https://artnoble.it/wp-content/uploads/2021/10/artnoble-text-02.svg",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 27",
+        "schede lette: 0, mostre in corso: 0"
       ]
     },
     {
       "galleria": "Banquet",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://banquetgallery.com/wp-content/uploads/2026/06/logo-bianco-png.png",
       "note": [
-        "fetch failed"
+        "link trovati: 4",
+        "schede lette: 0, mostre in corso: 0"
       ]
     },
     {
       "galleria": "BUILDING",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 2,
       "logo": "https://building-gallery.com/wp-content/themes/building/img/building-logo.png",
       "note": [
-        "fetch failed",
-        "tenute 2 mostre dall'aggiornamento precedente"
+        "link trovati: 2",
+        "schede lette: 2, mostre in corso: 2"
       ]
     },
     {
@@ -631,11 +612,12 @@
     },
     {
       "galleria": "Fondazione Nicola Trussardi",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://www.fondazionenicolatrussardi.com/wp-content/themes/adios-child/img/logo_fondazione.png",
       "note": [
-        "pagina di verifica anti-robot"
+        "link trovati: 35",
+        "schede lette: 4, mostre in corso: 0"
       ]
     },
     {
@@ -713,9 +695,7 @@
       "mostre": 0,
       "logo": "non trovato",
       "note": [
-        "link trovati: 0",
-        "schede lette: 0, mostre in corso: 0",
-        "nessun link trovato nella pagina elenco"
+        "fetch failed"
       ]
     },
     {
@@ -811,11 +791,12 @@
     },
     {
       "galleria": "Loom Gallery",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://loomgallery.com/wp-content/uploads/2025/05/loom-logo2025.svg",
       "note": [
-        "pagina di verifica anti-robot"
+        "link trovati: 32",
+        "schede lette: 0, mostre in corso: 0"
       ]
     },
     {
@@ -830,12 +811,12 @@
     },
     {
       "galleria": "M77 Gallery",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://www.m77gallery.com/wp-content/uploads/2021/07/LOGO_M77_new.png",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 34",
+        "schede lette: 10, mostre in corso: 1"
       ]
     },
     {
@@ -860,12 +841,12 @@
     },
     {
       "galleria": "Marcorossi artecontemporanea",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://www.marcorossiartecontemporanea.com/wp-content/uploads/2021/03/Raggruppa-501-e1615807468179.png",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 28",
+        "schede lette: 1, mostre in corso: 1"
       ]
     },
     {
@@ -900,12 +881,12 @@
     },
     {
       "galleria": "Monica De Cardenas",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://monicadecardenas.com/wp-content/uploads/2019/11/logo-01.svg",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 12",
+        "schede lette: 1, mostre in corso: 1"
       ]
     },
     {
@@ -981,11 +962,12 @@
     },
     {
       "galleria": "Tommaso Calabro",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "SVG dalla pagina",
       "note": [
-        "pagina di verifica anti-robot"
+        "link trovati: 25",
+        "schede lette: 0, mostre in corso: 0"
       ]
     },
     {
@@ -1000,12 +982,12 @@
     },
     {
       "galleria": "ZERO…",
-      "esito": "errore",
-      "mostre": 1,
-      "logo": "https://galleriazero.it/wp-content/uploads/2020/12/cropped-zerofavicon_Tavola-disegno-1-192x192.png",
+      "esito": "ok",
+      "mostre": 0,
+      "logo": "https://galleriazero.it/wp-content/uploads/2020/12/cropped-zerofavicon_Tavola-disegno-1-192x192.png (icona del sito)",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 52",
+        "schede lette: 1, mostre in corso: 0"
       ]
     }
   ]

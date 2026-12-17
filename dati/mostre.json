@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-16T16:09:16.109Z",
+  "aggiornato": "2026-12-17T11:48:19.015Z",
   "totale": 37,
   "mostre": [
     {
@@ -661,12 +661,11 @@
     },
     {
       "galleria": "Galleria Fumagalli",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://galleriafumagalli.com/wp-content/uploads/2019/01/logo-galleria-fumagalli.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 98",
-        "schede lette: 1, mostre in corso: 0"
+        "fetch failed"
       ]
     },
     {
@@ -932,12 +931,11 @@
     },
     {
       "galleria": "Ribot",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://www.ribotgallery.com/wp-content/uploads/2022/03/cropped-cropped-Ribot_logo-pos-neg-2-2-1.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 49",
-        "schede lette: 2, mostre in corso: 0"
+        "fetch failed"
       ]
     },
     {

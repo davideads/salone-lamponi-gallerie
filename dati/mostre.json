@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-22T12:51:23.443Z",
+  "aggiornato": "2026-12-23T12:30:10.868Z",
   "totale": 30,
   "mostre": [
     {
@@ -33,16 +33,6 @@
       "sito": "https://www.glendacinquegrana.com"
     },
     {
-      "galleria": "Colombo's Gallery",
-      "id": "colombo",
-      "titolo": "RIP IT UP AND START AGAIN Alessandro Bazan, Marco Cingolani, Aldo Damioli, Daniele Galliano, Max Rohr",
-      "link": "https://colomboarte.com/rip-it-up-and-start-again/",
-      "dal": "2026-11-26",
-      "al": "2027-01-26",
-      "logo": "https://www.salonelamponi.it/assets/img/loghi%20gallerie/GALLERY_COLOMBO.png",
-      "sito": "https://colomboarte.com"
-    },
-    {
       "galleria": "Lia Rumma",
       "id": "liarumma",
       "titolo": "Looking into the Past",
@@ -61,6 +51,16 @@
       "al": "2027-01-27",
       "logo": "https://www.canepaneri.com/pagine/sfondi/LogoTop.png",
       "sito": "https://www.canepaneri.com"
+    },
+    {
+      "galleria": "Colombo's Gallery",
+      "id": "colombo",
+      "titolo": "RIP IT UP AND START AGAIN Alessandro Bazan, Marco Cingolani, Aldo Damioli, Daniele Galliano, Max Rohr",
+      "link": "https://colomboarte.com/rip-it-up-and-start-again/",
+      "dal": "2026-11-26",
+      "al": "2027-01-26",
+      "logo": "https://www.salonelamponi.it/assets/img/loghi%20gallerie/GALLERY_COLOMBO.png",
+      "sito": "https://colomboarte.com"
     },
     {
       "galleria": "Massimo De Carlo",
@@ -319,12 +319,12 @@
     },
     {
       "galleria": "A arte Invernizzi",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://www.aarteinvernizzi.it/public/aarte/assets/images/logo.png",
       "note": [
-        "link trovati: 1",
-        "schede lette: 1, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -349,32 +349,30 @@
     },
     {
       "galleria": "ArtNoble Gallery",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://artnoble.it/wp-content/uploads/2021/10/artnoble-text-02.svg",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 27",
-        "schede lette: 0, mostre in corso: 0"
+        "pagina di verifica anti-robot"
       ]
     },
     {
       "galleria": "Banquet",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://banquetgallery.com/wp-content/uploads/2026/06/logo-bianco-png.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 4",
-        "schede lette: 0, mostre in corso: 0"
+        "fetch failed"
       ]
     },
     {
       "galleria": "BUILDING",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 2,
       "logo": "https://building-gallery.com/wp-content/themes/building/img/building-logo.png",
       "note": [
-        "link trovati: 2",
-        "schede lette: 2, mostre in corso: 2"
+        "fetch failed",
+        "tenute 2 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -390,12 +388,13 @@
     },
     {
       "galleria": "Camilla Prini Gallery",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://static.wixstatic.com/media/c818b9_cdeebe9cffbd437eb87b279a84b2a8e8~mv2.png",
       "note": [
-        "link trovati: 1",
-        "schede lette: 1, mostre in corso: 1"
+        "schede lette: 0, mostre in corso: 0",
+        "nessun link trovato nella pagina elenco",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -442,11 +441,9 @@
       "galleria": "Ciaccia Levi",
       "esito": "errore",
       "mostre": 0,
-      "logo": "https://www.ciaccialevi.com/assets/favicon/apple-touch-icon.png (icona del sito)",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 0",
-        "schede lette: 0, mostre in corso: 0",
-        "nessun link trovato nella pagina elenco"
+        "fetch failed"
       ]
     },
     {
@@ -542,12 +539,11 @@
     },
     {
       "galleria": "Fondazione Nicola Trussardi",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://www.fondazionenicolatrussardi.com/wp-content/themes/adios-child/img/logo_fondazione.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 35",
-        "schede lette: 4, mostre in corso: 0"
+        "pagina di verifica anti-robot"
       ]
     },
     {
@@ -625,7 +621,9 @@
       "mostre": 0,
       "logo": "non trovato",
       "note": [
-        "fetch failed"
+        "link trovati: 0",
+        "schede lette: 0, mostre in corso: 0",
+        "nessun link trovato nella pagina elenco"
       ]
     },
     {
@@ -641,22 +639,22 @@
     },
     {
       "galleria": "Galleria Poggiali",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://www.galleriapoggiali.com/assets/img/Galleria%20Poggiali.png",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 28",
-        "schede lette: 0, mostre in corso: 0"
+        "fetch failed"
       ]
     },
     {
       "galleria": "Galleria Raffaella Cortese",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "SVG dalla pagina",
       "note": [
-        "link trovati: 1",
-        "schede lette: 1, mostre in corso: 1"
+        "schede lette: 0, mostre in corso: 0",
+        "nessun link trovato nella pagina elenco",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -721,12 +719,11 @@
     },
     {
       "galleria": "Loom Gallery",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://loomgallery.com/wp-content/uploads/2025/05/loom-logo2025.svg",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 32",
-        "schede lette: 0, mostre in corso: 0"
+        "pagina di verifica anti-robot"
       ]
     },
     {
@@ -741,12 +738,12 @@
     },
     {
       "galleria": "M77 Gallery",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://www.m77gallery.com/wp-content/uploads/2021/07/LOGO_M77_new.png",
       "note": [
-        "link trovati: 34",
-        "schede lette: 10, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -771,12 +768,12 @@
     },
     {
       "galleria": "Marcorossi artecontemporanea",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://www.marcorossiartecontemporanea.com/wp-content/uploads/2021/03/Raggruppa-501-e1615807468179.png",
       "note": [
-        "link trovati: 28",
-        "schede lette: 1, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -811,12 +808,12 @@
     },
     {
       "galleria": "Monica De Cardenas",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 1,
       "logo": "https://monicadecardenas.com/wp-content/uploads/2019/11/logo-01.svg",
       "note": [
-        "link trovati: 12",
-        "schede lette: 1, mostre in corso: 1"
+        "pagina di verifica anti-robot",
+        "tenute 1 mostre dall'aggiornamento precedente"
       ]
     },
     {
@@ -892,12 +889,11 @@
     },
     {
       "galleria": "Tommaso Calabro",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "SVG dalla pagina",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 25",
-        "schede lette: 0, mostre in corso: 0"
+        "pagina di verifica anti-robot"
       ]
     },
     {
@@ -912,12 +908,11 @@
     },
     {
       "galleria": "ZERO…",
-      "esito": "ok",
+      "esito": "errore",
       "mostre": 0,
-      "logo": "https://galleriazero.it/wp-content/uploads/2020/12/cropped-zerofavicon_Tavola-disegno-1-192x192.png (icona del sito)",
+      "logo": "non trovato",
       "note": [
-        "link trovati: 52",
-        "schede lette: 1, mostre in corso: 0"
+        "pagina di verifica anti-robot"
       ]
     }
   ]

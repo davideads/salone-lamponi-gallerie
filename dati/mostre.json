@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-24T12:38:59.516Z",
+  "aggiornato": "2026-12-25T12:25:29.335Z",
   "totale": 27,
   "mostre": [
     {
@@ -289,12 +289,12 @@
     },
     {
       "galleria": "A arte Invernizzi",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://www.aarteinvernizzi.it/public/aarte/assets/images/logo.png",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 1",
+        "schede lette: 1, mostre in corso: 1"
       ]
     },
     {
@@ -319,30 +319,32 @@
     },
     {
       "galleria": "ArtNoble Gallery",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://artnoble.it/wp-content/uploads/2021/10/artnoble-text-02.svg",
       "note": [
-        "pagina di verifica anti-robot"
+        "link trovati: 27",
+        "schede lette: 0, mostre in corso: 0"
       ]
     },
     {
       "galleria": "Banquet",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://banquetgallery.com/wp-content/uploads/2026/06/logo-bianco-png.png",
       "note": [
-        "fetch failed"
+        "link trovati: 4",
+        "schede lette: 0, mostre in corso: 0"
       ]
     },
     {
       "galleria": "BUILDING",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://building-gallery.com/wp-content/themes/building/img/building-logo.png",
       "note": [
-        "fetch failed",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 1",
+        "schede lette: 1, mostre in corso: 1"
       ]
     },
     {
@@ -410,9 +412,11 @@
       "galleria": "Ciaccia Levi",
       "esito": "errore",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://www.ciaccialevi.com/assets/favicon/apple-touch-icon.png (icona del sito)",
       "note": [
-        "fetch failed"
+        "link trovati: 0",
+        "schede lette: 0, mostre in corso: 0",
+        "nessun link trovato nella pagina elenco"
       ]
     },
     {
@@ -508,11 +512,12 @@
     },
     {
       "galleria": "Fondazione Nicola Trussardi",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://www.fondazionenicolatrussardi.com/wp-content/themes/adios-child/img/logo_fondazione.png",
       "note": [
-        "pagina di verifica anti-robot"
+        "link trovati: 35",
+        "schede lette: 4, mostre in corso: 0"
       ]
     },
     {
@@ -590,9 +595,7 @@
       "mostre": 0,
       "logo": "non trovato",
       "note": [
-        "link trovati: 0",
-        "schede lette: 0, mostre in corso: 0",
-        "nessun link trovato nella pagina elenco"
+        "fetch failed"
       ]
     },
     {
@@ -608,11 +611,12 @@
     },
     {
       "galleria": "Galleria Poggiali",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://www.galleriapoggiali.com/assets/img/Galleria%20Poggiali.png",
       "note": [
-        "fetch failed"
+        "link trovati: 28",
+        "schede lette: 0, mostre in corso: 0"
       ]
     },
     {
@@ -673,7 +677,7 @@
       "mostre": 0,
       "logo": "https://www.salonelamponi.it/assets/img/loghi gallerie/KR-logo-1000-px.jpg",
       "note": [
-        "fetch failed"
+        "pagina di verifica anti-robot"
       ]
     },
     {
@@ -688,11 +692,12 @@
     },
     {
       "galleria": "Loom Gallery",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://loomgallery.com/wp-content/uploads/2025/05/loom-logo2025.svg",
       "note": [
-        "pagina di verifica anti-robot"
+        "link trovati: 32",
+        "schede lette: 0, mostre in corso: 0"
       ]
     },
     {
@@ -707,12 +712,12 @@
     },
     {
       "galleria": "M77 Gallery",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://www.m77gallery.com/wp-content/uploads/2021/07/LOGO_M77_new.png",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 34",
+        "schede lette: 10, mostre in corso: 1"
       ]
     },
     {
@@ -737,12 +742,12 @@
     },
     {
       "galleria": "Marcorossi artecontemporanea",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://www.marcorossiartecontemporanea.com/wp-content/uploads/2021/03/Raggruppa-501-e1615807468179.png",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 28",
+        "schede lette: 1, mostre in corso: 1"
       ]
     },
     {
@@ -777,12 +782,12 @@
     },
     {
       "galleria": "Monica De Cardenas",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 1,
       "logo": "https://monicadecardenas.com/wp-content/uploads/2019/11/logo-01.svg",
       "note": [
-        "pagina di verifica anti-robot",
-        "tenute 1 mostre dall'aggiornamento precedente"
+        "link trovati: 12",
+        "schede lette: 1, mostre in corso: 1"
       ]
     },
     {
@@ -819,9 +824,11 @@
       "galleria": "Renata Fabbri",
       "esito": "errore",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://www.renatafabbri.it/wp-content/uploads/2023/01/renata_logo.svg",
       "note": [
-        "fetch failed"
+        "link trovati: 0",
+        "schede lette: 0, mostre in corso: 0",
+        "nessun link trovato nella pagina elenco"
       ]
     },
     {
@@ -856,11 +863,12 @@
     },
     {
       "galleria": "Tommaso Calabro",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "SVG dalla pagina",
       "note": [
-        "pagina di verifica anti-robot"
+        "link trovati: 25",
+        "schede lette: 0, mostre in corso: 0"
       ]
     },
     {
@@ -875,11 +883,12 @@
     },
     {
       "galleria": "ZERO…",
-      "esito": "errore",
+      "esito": "ok",
       "mostre": 0,
-      "logo": "non trovato",
+      "logo": "https://galleriazero.it/wp-content/uploads/2020/12/cropped-zerofavicon_Tavola-disegno-1-192x192.png (icona del sito)",
       "note": [
-        "pagina di verifica anti-robot"
+        "link trovati: 52",
+        "schede lette: 1, mostre in corso: 0"
       ]
     }
   ]
